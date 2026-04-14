@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Gabungan Contoh jQuery</title>
+
+    <!-- Pakai CDN (lebih gampang, gak perlu download) -->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+    <script>
+        $(document).ready(function() {
+
+            // 1. Hello World
+            $("#btnHello").click(function() {
+                $("#output").html("Hello, World!");
+            });
+
+            // 2. Hide / Show
+            $("#hide").click(function() {
+                $("#text").hide();
+            });
+
+            $("#show").click(function() {
+                $("#text").show();
+            });
+
+            // 3. Animasi
+            $("#animateBtn").click(function() {
+                $("#box").animate({
+                    height: 'toggle'
+                });
+            });
+
+        });
+    </script>
+</head>
+
+<body>
+
+    <h2>1. Hello World</h2>
+    <button id="btnHello">Tampilkan Hello</button>
+    <p id="output"></p>
+
+    <hr>
+
+    <h2>2. Hide / Show</h2>
+    <p id="text">Jika klik tombol Hide, saya akan hilang.</p>
+    <button id="hide">Hide</button>
+    <button id="show">Show</button>
+
+    <hr>
+
+    <h2>3. Animasi</h2>
+    <p>Klik tombol untuk animasi.</p>
+    <button id="animateBtn">Start Animation</button>
+
+    <div id="box" style="background:#98bf21; height:100px; width:100px; position:relative; margin-top:10px;">
+    </div>
+
+</body>
+</html>
